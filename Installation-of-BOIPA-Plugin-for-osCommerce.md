@@ -31,13 +31,13 @@ osCommerce version 2.x
 
 For authorized transactions you can create capture directly to IPG back office from osCommerce. To do this open an order and scroll down to the bottom of the page, you will see the Capture button shown like the screenshot below:
 
-![](RackMultipart20200514-4-122f54i_html_4f5de1376dbe4262.png)
+![](https://github.com/learyeoin/media/blob/master/boipa%20auth.PNG)
 
 ## Void
 
 For authorized transactions you can void directly to IPG back office from osCommerce. To do this open an order and scroll down to the bottom of the page, you will see the Void button shown like the screenshot below:
 
-![](RackMultipart20200514-4-122f54i_html_4f5de1376dbe4262.png)
+![](https://github.com/learyeoin/media/blob/master/boipa%20auth.PNG)
 
 ##
 
@@ -46,7 +46,7 @@ For authorized transactions you can void directly to IPG back office from osComm
 
 For paid transactions you can create refunds and send them automatically to IPG back office from osCommerce. To do this open an order and scroll down to the bottom of the page, you will see the Refund button shown like the screenshot below:
 
-![](RackMultipart20200514-4-122f54i_html_7b624b4a8dda25dd.png)
+![](https://github.com/learyeoin/media/blob/master/boipa%20Refund.PNG)
 
 ## Security
 
