@@ -67,7 +67,7 @@ What if I don't want to set up SSL/TLS yet?
 Navigate to Localization > Currencies , add a new Currency as Euro like below:
 
 ![](https://github.com/learyeoin/media/blob/master/oscommerce%20currency.png)
-If that does not work then you can change the Currency in the english.php file which can be found at: `catalog` >`includes` > `languages` and change to // if USE_DEFAULT_LANGUAGE_CURRENCY is true, use the following currency, instead of the applications default currency (used when changing language)
+If that does not work then you can change the Currency in the english.php file which can be found at: `catalog` >`includes` > `languages` and change to
 define('LANGUAGE_CURRENCY', 'EUR'); if you wish to change to EUR. 
 Then ensure to have set "Switch To Default Language Currency" set to `True` as below:
 ![](https://github.com/learyeoin/media/blob/master/currency%20switch.PNG)
