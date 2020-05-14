@@ -1,0 +1,69 @@
+**Introduction**
+
+This manual is for the installation, configuration and the use of the payment module for osCommerce v2.x and BOIPA. Before installing ensure you have the required details for setup. You will need:
+
+- BOIPA Merchant ID
+- BOIPA password
+- BOIPA payment plugin
+- osCommerce administrator login details.
+
+## System requirements:
+
+osCommerce version 2.x
+
+## Installation
+
+1. Upload the contents of the folder (including `admin`,`ext`,`images`,`includes`) to the<root> folder of your osCommerce installation
+2. Make sure the Web User have write permissions to the following file `<admin>/orders.php`, because it will be extended to allow managing order transactions
+3. Log into the osCommerce's back office, Navigate to Modules > Payment , and click `Install Module` button. Select `BOIPA` module and click `Install Module` button. Then you will see the module installed successfully like below:
+
+![](https://github.com/learyeoin/media/blob/master/oscom%20BOIPA%20install.PNG)
+
+## Configuration
+
+1. Next click `Edit` button on the module, you will see the configuration panel:
+
+![](https://github.com/learyeoin/media/blob/master/oscom%20BOIPA%20config.PNG)
+
+1. Fill in the merchant ID, password and the Brand ID, select the payment mode and payment action, enable the module, then click on the `save` button at the bottom.
+
+## Capture
+
+For authorized transactions you can create capture directly to IPG back office from osCommerce. To do this open an order and scroll down to the bottom of the page, you will see the Capture button shown like the screenshot below:
+
+![](RackMultipart20200514-4-122f54i_html_4f5de1376dbe4262.png)
+
+## Void
+
+For authorized transactions you can void directly to IPG back office from osCommerce. To do this open an order and scroll down to the bottom of the page, you will see the Void button shown like the screenshot below:
+
+![](RackMultipart20200514-4-122f54i_html_4f5de1376dbe4262.png)
+
+##
+
+
+## Refunds
+
+For paid transactions you can create refunds and send them automatically to IPG back office from osCommerce. To do this open an order and scroll down to the bottom of the page, you will see the Refund button shown like the screenshot below:
+
+![](RackMultipart20200514-4-122f54i_html_7b624b4a8dda25dd.png)
+
+## Security
+
+Do I need to use SSL/TLS on my payment pages?
+
+Yes, for a couple of reasons:
+
+- It&#39;s more secure. In particular, it significantly reduces your risk of being exposed to a man-in-the-middle attack.
+- Users correctly feel more comfortable sharing their payment information on pages visibly served over HTTPS. Your conversion rate is likely to be higher if your pages are served over SSL/TLS, too.
+
+What if I don't want to set up SSL/TLS yet?
+
+- You can test your page--but not live transactions--before installing your SSL/TLS certificate. You don&#39;t need to enable HTTPS until you're ready to go live.
+- To test live transactions without your own SSL/TLS certificate, you could host your site with a provider that provides a secure subdomain.
+
+## Add new Currency
+
+Navigate to Localization > Currencies , add a new Currency as Euro like below:
+
+![](RackMultipart20200514-4-122f54i_html_9f0e09c422fa8c3.png)
