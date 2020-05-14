@@ -66,4 +66,4 @@ What if I don't want to set up SSL/TLS yet?
 
 Navigate to Localization > Currencies , add a new Currency as Euro like below:
 
-![](RackMultipart20200514-4-122f54i_html_9f0e09c422fa8c3.png)
+![](https://github.com/learyeoin/media/blob/master/oscommerce%20currency.png)
